@@ -1,5 +1,9 @@
 ### Passbolt 
-É uma ferramenta de gerenciamento de senhas para times. Livre, com código aberto,  extensível, baseada em OpenPGP e pode ser configurada em um servidor local. Veja mais informações no [site oficial](https://www.passbolt.com/) da ferramenta. Para a administração de servidores e sistemas, há necessidade da utilização de acessos administrativos do ambiente, deixar apenas uma pessoa com acesso admnistrativo é inseguro, caso ocorra um problema ou alguma intervenção seja necessária e o responsável não esteja presente, não há o que fazer até que o mesmo seja localizado. Por isso e para tornar a transferência de informações mais segura a COTIC adotou um cofre de senhas. Com o passbolt é possível salvar e compartilhar senhas de forma segura.
+É uma ferramenta de gerenciamento de senhas para times. Livre, com código aberto,  extensível, baseada em OpenPGP e pode ser configurada em um servidor local. Veja mais informações no [site oficial](https://www.passbolt.com/) da ferramenta. 
+
+### Porque usar?
+
+Para a administração de servidores e sistemas, há necessidade da utilização de acessos administrativos ao ambiente, deixar apenas uma pessoa com acesso admnistrativo é inseguro e deixar o acesso disponível a todos também. Por isso e para tornar a transferência de informações mais eficaz a COTIC adotou um cofre de senhas. Com o passbolt é possível salvar e compartilhar senhas de forma segura.
 
 ### Instalação e configuração - via docker-compose:
 
